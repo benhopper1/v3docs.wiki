@@ -1,0 +1,8 @@
+# Loader Widget:
+
+
+OPTIONS:
+
+METHODS:
+EVENTS:
+EXAMPLES:
