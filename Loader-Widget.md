@@ -47,7 +47,7 @@ var loaderWidget = new LoaderWidget
 		},
 		{
 			// -- PAGES HERE --------
-                        appointmentReports:
+            appointmentReports:
 				{
 					page:
 						{
