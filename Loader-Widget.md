@@ -37,8 +37,47 @@ OR
 ### {
 ### }
 
+example:
 
-
+var loaderWidget = new LoaderWidget
+    (
+        {
+            // -- OPTIONS HERE --------
+            containerDiv:'#ReportContainer',
+        },
+        {
+            appointmentReports:
+                {
+                    page:
+                        {
+                            route:'...',
+                            transType:'post',
+                            data:{params:{command:'read'}},
+                            responseData:false,
+                            onPageLoading:function(page){},
+                            onPageLoaded:function(page, responseData){},
+                        },
+                    sections:function(selfPage, selfResponseData){
+                        var result = 
+                            {
+                                report:
+                                    {
+                                        type:'AccordionFormControl',
+                                        title:'Appointment Reports',
+                                        autoExpand:true,
+                                        refKey:'apptReportForm',
+                                        form:{ ... },
+                                        fields: [{...},{...}],
+                                    },
+                                anotherSection:{...},
+                                anotherSection2:{...},
+                            }
+                        return result;
+                    },
+            anotherPage:{...},
+            anotherPage2:{...},
+        }
+    );
 
 
 ***
