@@ -1,4 +1,5 @@
 [Controls](https://github.com/benhopper1/v3docs/wiki/Controls)
+[LoaderWidget](https://github.com/benhopper1/v3docs/wiki/Loader-Widget)
 # Overview
 Everything belongs to an inhertance chain. So each control or class or whatever, can be extended into something
 more specific. Like TransferNumberControl is inherited from TextControl. It has added masking and validation explicits. It 
