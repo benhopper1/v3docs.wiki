@@ -17,6 +17,10 @@ This information is used to load the init data or whatever from a modax that is 
 This is where we can get information to populate select controls etc... , before the build of the html or DOM creates....
 
 ### page:{
+
+containerType:'existingDivContainer'  // This is optional, default = 'silentAccordionContainer', view srcCode
+containerExtraData:{}                // When specifying containerType, you can send data to the method..
+
 route:public_path + 'modax/reports/AppointmentReports_Init'
 
 transType:'post'
