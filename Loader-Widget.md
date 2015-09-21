@@ -30,9 +30,13 @@ onPageLoading:function(page){}
 onPageLoaded:function(page, responseData){}
 
 ### }
-### sections:{
-
+### sections:
+This can be a normal json structure or a function returning the json structure. Using as a function allows the structure to be called after the init data is back from the page load. The function passes in page and the response data from the page's ajax response. This is important to be able to fill the select2 or whatever control may need data returned by ajax.
+### function(page, ajaxResponse){}
+OR
+### {
 ### }
+
 
 
 
