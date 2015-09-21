@@ -38,7 +38,9 @@ OR
 ### }
 
 example:
-
+`ffffff
+               g
+`
 var loaderWidget = new LoaderWidget
     (
         {
