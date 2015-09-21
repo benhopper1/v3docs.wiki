@@ -46,7 +46,7 @@ var loaderWidget = new LoaderWidget
 			containerDiv:'#ReportContainer',
 		},
 		{
-			// -- SECTIONS HERE --------
+			// -- PAGES HERE --------
                         appointmentReports:
 				{
 					page:
