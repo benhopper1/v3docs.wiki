@@ -19,6 +19,27 @@ This control is used to display a button/icon/button with icon/button with icon 
 Also has a nice call back when clicked, passing instances refs of the form, button. And html element to button.
 ### options
 (options not listed in base control options)
+```javascript
+{
+
+				// this control sends all html that forms needs
+				htmlReady:true,
+
+				//caption inside button
+				buttonCaption:'myButton',
+
+				//label used by form, beside or above button
+				labelCaption:'myCaption',
+
+				// class specific to button
+				buttonClass:'',
+
+				// class specific to button
+				iconClass:'',
+				icon:false, // left / right
+
+}
+```
 
 Example:
 ```javascript
@@ -29,6 +50,3 @@ Example:
 		},
 	},
 ```
-<div id="#two">
-Ok You are here
-</div>
