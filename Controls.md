@@ -1,21 +1,52 @@
 # Controls
 
 BaseControl
+```javascript
 options:
-refKey
-refType
-data
-formHide
-validator
-{
-enabled:true,
-required:false,
-},
-br
-class
-labelClass
-wrapClass
-controlClass
+	{
+		name:false,
+		width:false,
+
+		//used by CoreCollection Object,,,,Usful for ref querying....
+		refKey:'general',
+		refType:'unknown',
+		
+		//here just for you, use for whatever....
+		data:{},
+
+		//Will not display on a form, gets ignored ....
+		formHide:false,
+		//Will not display on a table, gets ignored ....
+		tableHide:false,
+
+		//validator options, each control gets its own validator object....
+		validator:
+			{
+				enabled:true,
+				required:false,
+			},
+
+		//when on a form this puts a line break after the html $('<div></div>');;;;;
+		br:false,
+
+		//differes between cntrols but normally the container get this.
+		class:'',
+		//labels class.....
+		labelClass:'col-sm-1',
+		//wraper around the control div
+		wrapClass:'col-sm-6',
+		//controls class....
+		controlClass:'',
+
+		//Callbacks---------------------------------------
+		onLoad:  function(){},
+		onClick: function(el, commonValue, value, text){},
+		onFocus: function(el, commonValue, value, text){},
+		onBlur:  function(el, commonValue, value, text){},
+		onChange:  function(el, commonValue, value, text){},
+	}
+```
+
 
 
 
@@ -24,58 +55,61 @@ controlClass
 ## METHODS
 ***
 
+Initiates the mask plugin on provided (e,) element. Override to do something better.
+
 ```javascript
 _maskInput:function(e, mask, maskOptions){}
 ```
-Initiates the mask plugin on provided (e,) element. Override to do something better.
 
 ***
+This property gets set by getValidator()....Must read to understand nature of this...
+
 ```javascript
 validator:false,
 ```
-This property gets set by getValidator()....Must read to understand nature of this...
 
 ***
+This property gets set by createHtml()... usually element is the main div. Could use like: $(this.element).hide();
+
 ```javascript
 element:false,
 ```
-This property gets set by createHtml()... usually element is the main div. Could use like: $(this.element).hide();
 ***
+Think singleton. Stores the only instance of validator class for this control. Creates the instance when
+one does not exist.
 ```javascript
 getValidator:function(){}
 ```
-Think singleton. Stores the only instance of validator class for this control. Creates the instance when
-one does not exist.
 ***
+validates the value or data by calls to validation object..
 ```javascript
 _executeValidation:function(){}
 ```
-validates the value or data by calls to validation object..
 
 ***
+called after validation. This method then determins if pass/fail and then calls _onValidationError or _onValidationSuccess
 ```javascript
 _onValidation:function(resultStructure){}
 ```
-called after validation. This method then determins if pass/fail and then calls _onValidationError or _onValidationSuccess
 ***
+called by _onValidation
 ```javascript
 _onValidationError:function(resultStructure){}
 ```
-called by _onValidation
 ***
+called by _onValidation
 ```javascript
 _onValidationSuccess:function(resultStructure){}
 ```
-called by _onValidation
 ***
 ```javascript
 _onValidationClear:function(resultStructure){}
 ```
 ***
+could be called by form during a clear.....
 ```javascript
 _clearValidationErrorsAndSuccess:function(){}
 ```
-could be called by form during a clear.....
 ***
 ```javascript
 toString:function(){ }
@@ -89,40 +123,40 @@ init:function(){}
 toJson:function(){}
 ```
 ***
+Clears the control.
 ```javascript
 clear:function(){}
 ```
-This calls .clear() of all controls collected
 ***
+ignore, will deprecate
 ```javascript
 refresh:function(){}
 ```
-ignore, will deprecate
 
 ***
+creates the html for the control and returns the div...Should be overrided by all controls..
 ```javascript
 createHtml:function(){}
 ```
-creates the html for the control and returns the div...Should be overrided by all controls..
 
 ***
+Put this instant into the CoreColllection(collection of every instant in the core)
+might deprecate in favor of more accurate and grouped references..
 ```javascript
 addToCoreCollection:function(){}
 ```
-Put this instant into the CoreColllection(collection of every instant in the core)
-might deprecate in favor of more accurate and grouped references..
 
 ***
+called once html injection has occured and now ready to install plugins or whatever...
 ```javascript
 domReady:function(el){}
 ```
-called once html injection has occured and now ready to install plugins or whatever...
 
 ***
+Define how this control handles the enter key....
 ```javascript
 enterKey:function(e){}
 ```
-Define how this control handles the enter key....
 
 ***
 ```javascript
