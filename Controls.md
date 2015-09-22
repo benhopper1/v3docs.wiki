@@ -1,4 +1,4 @@
-[Goto the core controls](ddd)
+[Goto the core controls](https://github.com/benhopper1/v3docs/wiki/Core-Controls)
 # Controls
 
 BaseControl
