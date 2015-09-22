@@ -8,6 +8,11 @@ options:
 		name:false,
 		width:false,
 
+		//use with caution, this tells form not add label and container with this control,
+		//you have to send the full build and that is trickey,, sugestion, leave this false
+		// unless you have great need.
+		htmlReady:false,
+
 		//used by CoreCollection Object,,,,Usful for ref querying....
 		refKey:'general',
 		refType:'unknown',
@@ -46,6 +51,7 @@ options:
 		onBlur:  function(el, commonValue, value, text){},
 		onChange:  function(el, commonValue, value, text){},
 	}
+
 ```
 
 
