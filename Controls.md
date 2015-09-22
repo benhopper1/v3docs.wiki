@@ -1,3 +1,4 @@
+[Goto the core controls](ddd)
 # Controls
 
 BaseControl
