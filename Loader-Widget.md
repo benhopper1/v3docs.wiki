@@ -88,5 +88,34 @@ var loaderWidget = new LoaderWidget
 ***
 ## METHODS:
 
+***
+Used to extract the hash from the current url and load that particular page / tab.
+```javascript
+loadByUrlHash(){}
+```
+example:
+```javascript
+$(document).on('submenuClick',function(e, inHash){
+	loaderWidget.load(inHash.replace('#', ''));
+});
+```
+
+
+***
+You will be providing the name to load that particular page / tab.
+```javascript
+load:function(name){}
+```
+
+example:
+```javascript
+//loads by hash or by first tab,
+$(document).ready(function(){
+	loaderWidget.loadByUrlHash();
+});
+```
+***
+
+
 ## EVENTS:
 ## EXAMPLES:
