@@ -14,6 +14,8 @@ All the controls use the same base class 'BaseControl' So they have a very simil
 
 
 
+***
+
 ## ButtonControl
 This control is used to display a button/icon/button with icon/button with icon and caption
 Also has a nice call back when clicked, passing instances refs of the form, button. And html element to button.
