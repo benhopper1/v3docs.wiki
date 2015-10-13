@@ -65,4 +65,4 @@ Very easily done by adding frame:{row:0,column:0}, to our field options on the s
 	}
 ```
 
-Notice that you can add multiple controls to the same frame. That's all there is to it. Hapy coding:)
+Notice that you can add multiple controls to the same frame. That's all there is to it. Happy coding:)
