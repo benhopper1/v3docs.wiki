@@ -2,7 +2,8 @@
 ***
 ![](https://github.com/benhopper1/v3docs/blob/master/page_layout3.jpeg width="48")
 ***
-
+<img src="https://github.com/benhopper1/v3docs/blob/master/page_layout3.jpeg" width="90%">
+***
 # Loader Widget:
 
 ***
