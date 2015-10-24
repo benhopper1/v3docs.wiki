@@ -1,6 +1,6 @@
 ![](https://github.com/benhopper1/v3docs/blob/master/page_layout2.jpeg)
 ***
-https://github.com/benhopper1/v3docs/blob/master/page_layout3.jpeg
+![](https://github.com/benhopper1/v3docs/blob/master/page_layout3.jpeg)
 ***
 
 # Loader Widget:
